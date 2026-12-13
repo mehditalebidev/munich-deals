@@ -1,0 +1,12 @@
+.env
+data/
+__pycache__/
+.venv/
+# Daily pages (written by src/report.py on each run, published to Wasmer Edge).
+site/public/index.html
+site/public/r/
+
+# Personal interests (copy interests.example.md to interests.md).
+interests.md
+# Local tool settings.
+.claude/

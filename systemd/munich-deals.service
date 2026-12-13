@@ -1,0 +1,14 @@
+[Unit]
+Description=Daily deals in Germany and Munich to Telegram
+StartLimitIntervalSec=3h
+StartLimitBurst=4
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/munich-deals
+ExecStart=/usr/bin/python3 -u %h/projects/munich-deals/src/main.py run
+Environment=PATH=%h/.local/bin:%h/.wasmer/bin:/usr/local/bin:/usr/bin
+# No network right after boot or resume: try again later.
+Restart=on-failure
+RestartSec=15min
+TimeoutStartSec=1h

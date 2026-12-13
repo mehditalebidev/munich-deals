@@ -1,0 +1,10 @@
+[Unit]
+Description=Deals in Germany and Munich every day at 08:00
+
+[Timer]
+OnCalendar=*-*-* 08:00:00 Europe/Berlin
+# If the computer is off or asleep at 08:00, run when it is on again.
+Persistent=true
+
+[Install]
+WantedBy=timers.target
