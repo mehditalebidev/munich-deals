@@ -116,3 +116,7 @@ runs) is in `data/state.json`. Settings are in `src/config.py` and can be change
 | `systemd/` | the user timer and service |
 
 Please respect the terms of the deal sites. The collector waits 1.5 s between two requests to the same site.
+
+## License
+
+MIT, see `LICENSE`.
